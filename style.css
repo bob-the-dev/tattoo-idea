@@ -1,0 +1,38 @@
+img {
+  display: none;
+  --w: clamp(300px, 400px, 90vw);
+  width: var(--w) !important;
+  aspect-ratio: 160/144;
+  border-radius: 4px;
+  /* background-color: white; */
+  box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.1);
+}
+
+:root,
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 1rem;
+  margin: 0;
+
+  width: 100%;
+  /* display: flex; */
+  min-height: 100dvh;
+  /* justify-content: center; */
+  /* align-items: center; */
+}
+
+.q5-normal {
+  /* display: none; */
+}
+canvas {
+  position: relative;
+  z-index: -1 !important;
+}
+
+* {
+  /* opacity: 1 !important;
+  background-color: white !important; */
+}
